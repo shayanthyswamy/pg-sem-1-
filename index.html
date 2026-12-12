@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTrip – Tourist Itinerary Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✈</span> SmartTrip
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html" class="btn-nav">Register</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tag">Your journey starts here</p>
+            <h1>Plan Your Perfect Trip<br><span class="highlight">In Minutes</span></h1>
+            <p class="hero-desc">
+                Enter your destination, budget, and interests — SmartTrip generates a personalized
+                day-wise itinerary with hotel suggestions and cost estimates.
+            </p>
+            <div class="hero-buttons">
+                <a href="register.html" class="btn btn-primary">Get Started</a>
+                <a href="login.html" class="btn btn-outline">Login</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Destinations</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num">14</span>
+                <span class="stat-label">Max Days</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num">4</span>
+                <span class="stat-label">Interest Types</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why SmartTrip?</h2>
+            <p class="section-subtitle">Everything you need for hassle-free travel planning</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3>Day-wise Itinerary</h3>
+                    <p>Automatically organized schedule spread across your travel days.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Budget Estimation</h3>
+                    <p>Get a clear breakdown of hotel, food, transport, and ticket costs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Interest-based</h3>
+                    <p>Places matched to your preferences — nature, food, adventure, or shopping.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Plan on any device — desktop, tablet, or mobile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Featured Destinations</h2>
+            <p class="section-subtitle">Popular spots ready for your next adventure</p>
+            <div class="dest-grid">
+                <div class="dest-card" data-dest="Mysore">
+                    <div class="dest-img mysore"></div>
+                    <div class="dest-info">
+                        <h3>Mysore</h3>
+                        <p>Palaces, gardens & royal heritage</p>
+                        <a href="login.html" class="dest-link">Plan Trip →</a>
+                    </div>
+                </div>
+                <div class="dest-card" data-dest="Goa">
+                    <div class="dest-img goa"></div>
+                    <div class="dest-info">
+                        <h3>Goa</h3>
+                        <p>Beaches, nightlife & Portuguese charm</p>
+                        <a href="login.html" class="dest-link">Plan Trip →</a>
+                    </div>
+                </div>
+                <div class="dest-card" data-dest="Jaipur">
+                    <div class="dest-img jaipur"></div>
+                    <div class="dest-info">
+                        <h3>Jaipur</h3>
+                        <p>Pink city forts & vibrant bazaars</p>
+                        <a href="login.html" class="dest-link">Plan Trip →</a>
+                    </div>
+                </div>
+                <div class="dest-card" data-dest="Ooty">
+                    <div class="dest-img ooty"></div>
+                    <div class="dest-info">
+                        <h3>Ooty</h3>
+                        <p>Hill station tea gardens & cool breeze</p>
+                        <a href="login.html" class="dest-link">Plan Trip →</a>
+                    </div>
+                </div>
+                <div class="dest-card" data-dest="Delhi">
+                    <div class="dest-img delhi"></div>
+                    <div class="dest-info">
+                        <h3>Delhi</h3>
+                        <p>Historic monuments & street food paradise</p>
+                        <a href="login.html" class="dest-link">Plan Trip →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <span class="step-num">1</span>
+                    <h3>Register & Login</h3>
+                    <p>Create your account to get started</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <span class="step-num">2</span>
+                    <h3>Enter Details</h3>
+                    <p>Destination, days, budget & interests</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <span class="step-num">3</span>
+                    <h3>Get Your Plan</h3>
+                    <p>Personalized itinerary with cost breakdown</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">✈</span> SmartTrip
+                <p>Tourist Itinerary Planner — HTML, CSS, JavaScript & Java Servlet</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SmartTrip. Built for educational mini-project.</p>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

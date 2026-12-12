@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Trip – SmartTrip</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✈</span> SmartTrip
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planner.html" class="active">Plan Trip</a></li>
+                <li><a href="planner.html" class="btn-nav">Get Started</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <main class="planner-page">
+        <div class="container planner-container">
+            <div class="planner-header">
+                <p class="welcome-tag" id="userWelcome">Welcome!</p>
+                <h1>Plan Your Trip</h1>
+                <p id="userSubtitle">Tell us where you want to go and we'll build your personalized itinerary.</p>
+            </div>
+
+            <div class="planner-layout">
+                <form id="tripForm" class="planner-form" action="result.html" method="get">
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <select id="destination" name="destination" required>
+                            <option value="">Select a destination</option>
+                            <option value="Mysore">Mysore</option>
+                            <option value="Goa">Goa</option>
+                            <option value="Jaipur">Jaipur</option>
+                            <option value="Ooty">Ooty</option>
+                            <option value="Delhi">Delhi</option>
+                        </select>
+                        <span class="error-msg" id="destError"></span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="days">Number of Days</label>
+                            <input type="number" id="days" name="days" min="1" max="14" value="3" required>
+                            <span class="error-msg" id="daysError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Budget (₹)</label>
+                            <input type="number" id="budget" name="budget" min="1000" step="500" value="5000" required>
+                            <span class="error-msg" id="budgetError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Travel Interests</label>
+                        <div class="interest-grid">
+                            <label class="interest-chip">
+                                <input type="checkbox" name="interests" value="Nature">
+                                <span>🌿 Nature</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" name="interests" value="Food">
+                                <span>🍜 Food</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" name="interests" value="Adventure">
+                                <span>🏔️ Adventure</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" name="interests" value="Shopping">
+                                <span>🛍️ Shopping</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" name="interests" value="Culture" checked>
+                                <span>🏛️ Culture</span>
+                            </label>
+                        </div>
+                        <span class="error-msg" id="interestError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span class="btn-text">Generate Itinerary</span>
+                        <span class="btn-loader hidden">⏳ Planning...</span>
+                    </button>
+                </form>
+
+                <aside class="preview-panel">
+                    <h3>Live Preview</h3>
+                    <div class="preview-card">
+                        <div class="preview-item">
+                            <span class="preview-label">Destination</span>
+                            <span class="preview-value" id="previewDest">—</span>
+                        </div>
+                        <div class="preview-item">
+                            <span class="preview-label">Duration</span>
+                            <span class="preview-value" id="previewDays">3 days</span>
+                        </div>
+                        <div class="preview-item">
+                            <span class="preview-label">Budget</span>
+                            <span class="preview-value" id="previewBudget">₹5,000</span>
+                        </div>
+                        <div class="preview-item">
+                            <span class="preview-label">Interests</span>
+                            <span class="preview-value" id="previewInterests">Culture</span>
+                        </div>
+                    </div>
+
+                    <div class="budget-breakdown">
+                        <h4>Estimated Split</h4>
+                        <div class="budget-bar">
+                            <div class="bar-segment hotel" id="barHotel" style="width:40%"></div>
+                            <div class="bar-segment food" id="barFood" style="width:25%"></div>
+                            <div class="bar-segment transport" id="barTransport" style="width:20%"></div>
+                            <div class="bar-segment tickets" id="barTickets" style="width:15%"></div>
+                        </div>
+                        <ul class="budget-legend">
+                            <li><span class="dot hotel"></span> Hotel ~40%</li>
+                            <li><span class="dot food"></span> Food ~25%</li>
+                            <li><span class="dot transport"></span> Transport ~20%</li>
+                            <li><span class="dot tickets"></span> Tickets ~15%</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">✈</span> SmartTrip
+                <p>Tourist Itinerary Planner</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="planner.html">Plan Trip</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SmartTrip. Built for educational mini-project.</p>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="itinerary-engine.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

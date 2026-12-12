@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Itinerary</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎉 Your Travel Itinerary</h1>
+
+    <p><b>👤 Name:</b> {{ name }}</p>
+    <p><b>📍 Destination:</b> {{ destination }}</p>
+    <p><b>📅 Days:</b> {{ days }}</p>
+    <p><b>💰 Budget:</b> {{ budget }}</p>
+    <p><b>🚌 Transport:</b> {{ transport }}</p>
+    <p><b>🏨 Hotel Preference:</b> {{ hotel }}</p>
+    <p><b>🎯 Interests:</b> {{ interests }}</p>
+
+    <h2>📋 Day-wise Plan</h2>
+
+    <ul>
+        {% for day in itinerary %}
+            <li>{{ day }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">⬅ Plan Another Trip</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Itinerary – SmartTrip</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✈</span> SmartTrip
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planner.html">Plan Trip</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <main class="result-page" id="printArea">
+        <div class="container" id="resultContent">
+            <!-- Rendered by script.js -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">✈</span> SmartTrip
+                <p>Tourist Itinerary Planner</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="planner.html">Plan Trip</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SmartTrip. Built for educational mini-project.</p>
+        </div>
+    </footer>
+
+    <div id="saveToast" class="toast hidden">Itinerary saved to favorites!</div>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
